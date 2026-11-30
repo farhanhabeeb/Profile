@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "farhanhabeeb.github.io",
+  "Id": "82bdeed9-5a92-4ff5-aee3-8a342fa2ef63"
+}
